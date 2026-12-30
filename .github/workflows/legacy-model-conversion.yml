@@ -1,7 +1,13 @@
 name: Legacy model conversion check
 
 on:
-  workflow_dispatch:
+  pull_request:
+    branches: [master]
+    paths:
+      - '.github/workflows/legacy-model-conversion.yml'
+      - 'scripts/**'
+      - 'models/export.pkl'
+      - 'requirements-modern.txt'
 
 permissions:
   contents: read

@@ -1,6 +1,7 @@
 name: Legacy model conversion check
 
-on:
+on:  
+  workflow_dispatch:
   pull_request:
     branches: [master]
     paths:

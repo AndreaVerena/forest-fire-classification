@@ -1,0 +1,7 @@
+# Candidate runtime for the converted TorchScript model.
+# This is intentionally separate from requirements.txt until image preprocessing
+# and end-to-end predictions have been validated against the original app.
+torch==2.6.0
+torchvision==0.21.0
+numpy>=1.26,<3
+Pillow>=10,<12
